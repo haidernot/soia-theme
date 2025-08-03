@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ page_title }}</title>
+  <style>
+    body {
+      background-color: {{ settings.background_color }};
+      color: {{ settings.text_color }};
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .btn {
+      background-color: {{ settings.primary_color }};
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background-color: {{ settings.secondary_color }};
+    }
+  </style>
+</head>
+<body>
+
+  <!-- هنا نستدعي الأقسام -->
+  {% section 'hero' %}
+  {% section 'products' %}
+
+</body>
+</html>

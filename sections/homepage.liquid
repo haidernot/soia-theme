@@ -1,0 +1,11 @@
+<div class="homepage" style="background-color: {{ settings.background_color }}; background-image: url({{ settings.hero_background | asset_url }}); background-size: cover; background-position: center; padding: 50px; text-align: center;">
+  <h1 style="color: {{ settings.primary_color }};">
+    {{ settings.hero_heading }}
+  </h1>
+  <p style="color: {{ settings.text_color }};">
+    {{ settings.hero_subheading }}
+  </p>
+  <a href="{{ settings.hero_button_link }}" class="btn" style="background-color: {{ settings.secondary_color }}; color: #fff; padding: 10px 20px; border-radius: 5px; display: inline-block; margin-top: 20px;">
+    {{ settings.hero_button_text }}
+  </a>
+</div>

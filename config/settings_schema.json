@@ -1,0 +1,141 @@
+[
+  {
+    "name": "الألوان",
+    "settings": [
+      {
+        "type": "color",
+        "id": "primary_color",
+        "label": "اللون الرئيسي",
+        "default": "#004aad"
+      },
+      {
+        "type": "color",
+        "id": "secondary_color",
+        "label": "اللون الثانوي",
+        "default": "#f5a623"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "لون الخلفية",
+        "default": "#f5f5f5"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "لون النصوص",
+        "default": "#333333"
+      }
+    ]
+  },
+  {
+    "name": "قسم البانر الرئيسي",
+    "settings": [
+      {
+        "type": "text",
+        "id": "hero_heading",
+        "label": "العنوان الرئيسي",
+        "default": "مرحباً بك في Soia Store"
+      },
+      {
+        "type": "text",
+        "id": "hero_subheading",
+        "label": "العنوان الفرعي",
+        "default": "أفضل المنتجات بأفضل الأسعار"
+      },
+      {
+        "type": "image_picker",
+        "id": "hero_background",
+        "label": "صورة الخلفية"
+      },
+      {
+        "type": "text",
+        "id": "hero_button_text",
+        "label": "نص الزر",
+        "default": "تسوق الآن"
+      },
+      {
+        "type": "url",
+        "id": "hero_button_link",
+        "label": "رابط الزر",
+        "default": "#products"
+      }
+    ]
+  },
+  {
+    "name": "قسم المنتجات",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "product1_image",
+        "label": "صورة المنتج 1"
+      },
+      {
+        "type": "text",
+        "id": "product1_name",
+        "label": "اسم المنتج 1",
+        "default": "منتج 1"
+      },
+      {
+        "type": "text",
+        "id": "product1_description",
+        "label": "وصف المنتج 1",
+        "default": "وصف المنتج 1"
+      },
+      {
+        "type": "url",
+        "id": "product1_link",
+        "label": "رابط المنتج 1",
+        "default": "#"
+      },
+      
+      {
+        "type": "image_picker",
+        "id": "product2_image",
+        "label": "صورة المنتج 2"
+      },
+      {
+        "type": "text",
+        "id": "product2_name",
+        "label": "اسم المنتج 2",
+        "default": "منتج 2"
+      },
+      {
+        "type": "text",
+        "id": "product2_description",
+        "label": "وصف المنتج 2",
+        "default": "وصف المنتج 2"
+      },
+      {
+        "type": "url",
+        "id": "product2_link",
+        "label": "رابط المنتج 2",
+        "default": "#"
+      },
+      
+      {
+        "type": "image_picker",
+        "id": "product3_image",
+        "label": "صورة المنتج 3"
+      },
+      {
+        "type": "text",
+        "id": "product3_name",
+        "label": "اسم المنتج 3",
+        "default": "منتج 3"
+      },
+      {
+        "type": "text",
+        "id": "product3_description",
+        "label": "وصف المنتج 3",
+        "default": "وصف المنتج 3"
+      },
+      {
+        "type": "url",
+        "id": "product3_link",
+        "label": "رابط المنتج 3",
+        "default": "#"
+      }
+    ]
+  }
+]
